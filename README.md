@@ -20,6 +20,7 @@ exercises, and projects for this year's computer science class.
 - [HalfDiamond.java](HalfDiamond.java)
 - [WorkWithNames.java](WorkWithNames.java)
 - [APCSA_HSR_REVİEW_1A.java](APCSA_HSR_REVİEW_1A.java)
+- [Bike.java](Bike.java)
 
 ### Runestone Notes:
 - [Runestone Notes](Runestone.md)

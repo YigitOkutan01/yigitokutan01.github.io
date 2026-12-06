@@ -168,3 +168,17 @@ should store a copy made with new Address(...). Method calls can be chained, lik
 p1.getAddress().getCity(). Static methods and variables belong to the class and all objects
 share one copy, like a personCounter the constructor increments. Static methods cannot use
 instance variables unless an object is passed in, and final makes a constant like PI.
+
+## Runestone U3P3
+Scope is where a variable can be used, and it is set by the closest enclosing curly braces.
+Instance variables have class level scope and are shared by all methods in the class, local
+variables and parameters have method level scope, and loop variables like i have block level
+scope and do not exist after the loop. A parameter like initName can only be used inside its
+own constructor, so toString must return name instead. If a local variable has the same name
+as an instance variable, the local one is used, like String name = "unknown" hiding the real
+name. The keyword this refers to the current object, so this.name = name lets a parameter
+have the same name as the instance variable, like in a BankAccount constructor. You can also
+pass this as an argument, like new Overtime(this), but static methods have no this. A class
+defines a type, objects do the actual work, fields hold data, methods define behavior and
+execution starts in the main method. Common mistakes are using a variable outside its scope,
+forgetting get and set methods for private variables, and not using what a method returns.

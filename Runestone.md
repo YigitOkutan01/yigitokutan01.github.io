@@ -142,3 +142,17 @@ to compare strings, like favFood.equals("pizza"), and indexOf(word) >= 0 checks 
 in a string. With % 2 and substring you can get the middle character of a string, one letter
 if the length is odd and two if it is even. Common mistakes are using = instead of ==, putting
 a ; after if (test), and using two ifs when you need an if and else.
+
+## Runestone U3P1
+Abstraction hides details to reduce complexity, so when designing a program you look for
+nouns to find classes and verbs to find methods, like Player and buyProperty in Monopoly.
+Programs can have beneficial and harmful impacts, like a recommendation algorithm that helps
+users find videos but can cause addiction, so programmers should test with many conditions
+to maximize system reliability. A class is a blueprint for objects with three parts: instance
+variables, constructors, and methods. Instance variables hold each object's own data and
+should be private, while constructors and most methodsare public. Instance methods are called 
+on an object, like p1.print(), and can change theinstance variables, like feed() adding 1 
+to health. A constructor has the same name as theclass and no return type, and sets the 
+initial state, like name = initName. With noconstructor, Java gives a default one that sets
+int to 0, double to 0.0, boolean to false,and reference types to null. Common mistakes are 
+giving a constructor a return type, writinginitName = name backwards, or making instance variables public.

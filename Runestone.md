@@ -156,3 +156,15 @@ to health. A constructor has the same name as theclass and no return type, and s
 initial state, like name = initName. With noconstructor, Java gives a default one that sets
 int to 0, double to 0.0, boolean to false,and reference types to null. Common mistakes are 
 giving a constructor a return type, writinginitName = name backwards, or making instance variables public.
+
+## Runestone U3P2
+A void method does an action without returning a value, while a non void method has a return
+type. Getters return a private instance variable, like getName(),setters are void methods 
+that change it, like setName(String newName), and toString returnsa description that 
+System.out.println(p1)calls automatically. Arguments are passed by value,
+so a primitive parameter is a copy, but an object parameter refers to the same object.
+Changing a mutable address with a1.setCity also changes it inside a Person, so constructors
+should store a copy made with new Address(...). Method calls can be chained, like
+p1.getAddress().getCity(). Static methods and variables belong to the class and all objects
+share one copy, like a personCounter the constructor increments. Static methods cannot use
+instance variables unless an object is passed in, and final makes a constant like PI.
